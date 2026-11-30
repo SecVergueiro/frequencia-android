@@ -1,0 +1,21 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/work/
+
+# Credenciais de assinatura. A chave privada define a identidade do app para
+# sempre: se vazar, qualquer pessoa publica uma atualização em nome dele.
+keystore.properties
+*.jks
+*.keystore
+
+# APKs entregues à usuária. São artefatos reproduzíveis a partir do código e de
+# 9 MB cada; versioná-los incharia o repositório sem preservar nada.
+/outputs/*.apk

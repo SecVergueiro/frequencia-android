@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lavanda da marca. Deliberadamente fora da escala verde-âmbar-vermelho do risco. -->
+    <color name="ic_launcher_background">#7C6BAE</color>
+</resources>
