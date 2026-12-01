@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  testes-jvm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+      # Testes de unidade na JVM (regras de faltas, geração das aulas e lembretes).
+      # Os 91 testes instrumentados precisam de emulador e rodam fora do CI.
+      - run: ./gradlew testDebugUnitTest
